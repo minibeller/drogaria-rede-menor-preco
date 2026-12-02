@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Drogaria Rede Menor Preço | São João da Boa Vista - SP</title>
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
     <meta name="description"
         content="Drogaria Rede Menor Preço em São João da Boa Vista - SP. Medicamentos, genéricos, perfumaria, fraldas, vista 360° da fachada e Disk Entrega pelo WhatsApp.">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -21,7 +22,6 @@
 
     <!-- Dados Estruturados SEO Local (Pharmacy) -->
     <script type="application/ld+json">
-
     {
       "@context": "https://schema.org",
       "@type": "Pharmacy",
@@ -57,7 +57,6 @@
         }
       ]
     }
-   
     </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -143,11 +142,11 @@
             z-index: 1000;
             background: var(--red);
             color: #FFFFFF;
-            padding: 14px 5%;
+            padding: 12px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 16px;
+            gap: 14px;
             box-shadow: 0 6px 24px rgba(142, 21, 21, 0.28);
         }
 
@@ -157,22 +156,35 @@
             gap: 12px;
             text-decoration: none;
             color: #FFFFFF;
+            min-width: 0;
+        }
+
+        .brand-logo {
+            height: 52px;
+            width: auto;
+            max-width: 150px;
+            object-fit: contain;
+            display: block;
+            flex-shrink: 0;
         }
 
         .brand-meta {
             display: flex;
             flex-direction: column;
+            min-width: 0;
         }
 
         .brand-name {
             font-size: 1.05rem;
             font-weight: 900;
             line-height: 1.1;
+            white-space: nowrap;
         }
 
         .brand-city {
             font-size: 0.78rem;
             color: #FEE2E2;
+            white-space: nowrap;
         }
 
         nav {
@@ -208,6 +220,7 @@
             align-items: center;
             gap: 8px;
             white-space: nowrap;
+            flex-shrink: 0;
             transition: var(--transition);
         }
 
@@ -337,7 +350,6 @@
             border-top: 6px solid var(--yellow);
         }
 
-        /* Fachada completa sem cortes e responsiva */
         .hero-card-media {
             width: 100%;
             background: #991B1B;
@@ -1060,6 +1072,15 @@
         }
 
         @media (max-width: 480px) {
+            .brand-logo {
+                height: 40px;
+                max-width: 112px;
+            }
+
+            .brand-name {
+                font-size: 0.92rem;
+            }
+
             .brand-city {
                 display: none;
             }
@@ -1094,20 +1115,7 @@
 
     <header>
         <a href="#inicio" class="brand" aria-label="Início - Drogaria Rede Menor Preço">
-            <svg width="136" height="54" viewBox="0 0 260 104" role="img"
-                aria-label="Logotipo Rede Menor Preço Drogarias">
-                <ellipse cx="130" cy="52" rx="116" ry="42" fill="#D62424" stroke="#FFFFFF" stroke-width="4" />
-                <path d="M 32 45 C 45 14, 198 10, 224 38 L 234 32 L 226 52 L 204 46 L 213 41 C 188 20, 56 22, 42 48 Z"
-                    fill="#FACC15" />
-                <path d="M 228 59 C 215 90, 62 94, 36 66 L 26 72 L 34 52 L 56 58 L 47 63 C 72 84, 204 82, 218 56 Z"
-                    fill="#FACC15" />
-                <text x="95" y="37" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13"
-                    font-weight="800" font-style="italic" text-anchor="middle">REDE</text>
-                <text x="130" y="57" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="21"
-                    font-weight="900" font-style="italic" text-anchor="middle">MENOR PREÇO</text>
-                <text x="148" y="74" fill="#FACC15" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13"
-                    font-weight="800" font-style="italic" text-anchor="middle">DROGARIAS</text>
-            </svg>
+            <img src="img/logo.png" alt="Logotipo Rede Menor Preço Drogarias" class="brand-logo">
             <div class="brand-meta">
                 <span class="brand-name">DROGARIA</span>
                 <span class="brand-city">São João da Boa Vista - SP</span>
